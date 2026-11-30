@@ -1,0 +1,14 @@
+llama-index
+pypdf
+openai
+python-dotenv
+ipykernel
+huggingface_hub
+llama-index-embeddings-huggingface-api
+llama-index-llms-groq
+ipywidgets
+jupyter
+nest_asyncio
+llama-index-embeddings-google-genai
+pymupdf
+llama-index-readers-file
